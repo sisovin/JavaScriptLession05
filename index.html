@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Variable in JavaScript</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body
+  class="bg-primary max-h-full justify-center items-center h-full sm:h-full md:h-full sm:p-4 md:p-4 p-4 m-auto rounded-lg shadow-lg text-white font-pregular text-lg sm:overflow-scroll md:overflow-scroll overflow-scroll">
+  <div class="flex flex-col">
+    <header>
+      <div id="app"
+        class="h-full max-h-full p-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800">
+        <h2 class="text-2xl font-bold">Lesson 05: Variable in JavaScript</h2>
+        <hr class="my-4" />
+        <div class="mt-6">
+          <p class="mt-4">
+            Variables in JavaScript are named containers for storing data
+            values. They allow you to label data with a descriptive name, so
+            you can use that name to refer to the data later in the program.
+            Here's how you can declare and use variables in JavaScript:
+          </p>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div
+          class="bg-primary dark:bg-gray-800 rounded-lg border border-gray-700 mt-3 p-4 flex flex-col items-center justify-center overflow-hidden">
+          <h2 class="font-bold border-2 border-gray-400 bg-orange-500 w-full rounded text-white mb-4 text-center">
+            1. Declaration:
+          </h2>
+          <div class="text-white p-4">
+            <p class="mb-4">
+              You declare a variable with the var, let, or const keyword,
+              followed by the variable name:
+            </p>
+            <ul class="space-y-3">
+              <li class="flex flex-row">
+                <svg class="h-6 w-6 flex-none fill-orange-100 stroke-orange-500 stroke-2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="11" />
+                  <path d="m8 13 2.165 2.165a1 1 0 0 0 1.521-.126L16 9" fill="none" />
+                </svg>
+                <p class="ml-4"><b>var:</b> is used in pre-ES6 versions of JavaScript.
+                  Variables declared with var are function-scoped or
+                  globally scoped if declared outside of a function.
+                </p>
+              </li>
+              <li class="flex flex-row">
+                <svg class="h-6 w-6 flex-none fill-orange-100 stroke-orange-500 stroke-2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="11" />
+                  <path d="m8 13 2.165 2.165a1 1 0 0 0 1.521-.126L16 9" fill="none" />
+                </svg>
+                <p class="ml-4"><b>let</b> and <b>const</b>: are introduced in ES6
+                  (ECMAScript 2015) for block-scoped variables. let allows
+                  reassignment, while const is for constants whose value
+                  cannot be changed once set.
+                </p>
+              </li>
+            </ul>
+          </div>
+          <h2 class="font-bold border-2 border-gray-400 bg-orange-500 w-full rounded text-white mb-4 text-center">
+            2. Initialization:
+          </h2>
+          <p class="p-4">
+            You can initialize a variable with a value at the time of declaration. Initialization is optional; a
+            variable declared without a value will have the value undefined.
+          </p>
+          <h2 class="font-bold border-2 border-gray-400 bg-orange-500 w-full rounded text-white mb-4 text-center">
+            3. Usage:
+          </h2>
+          <p class="p-4">
+            Once declared, you can use the variable in your code by referring to it by name.
+          </p>
+          <h2 class="font-bold border-2 border-gray-400 bg-orange-500 w-full rounded text-white mb-4 text-center">
+            4. Examples:
+          </h2>
+          <p>
+            Declaration and Initialization:
+            <br />
+          <div class="bg-gray-800 dark:bg-gray-900 rounded-lg border border-gray-700 p-4 mt-2 w-full">
+            <code class="text-white">
+                var name = "John Doe"; // Using var <br />
+                let age = 30; // Using let <br />
+                const birthday = "January 1, 1990"; // Using const
+              </code>
+          </div>
+          </p>
+          <p class=" mt-3">
+            Reassignment(applicable to var and let):
+            <br />
+          <div class="bg-gray-800 dark:bg-gray-900 rounded-lg border border-gray-700 p-4 mt-2 w-full">
+            <code class="text-white">
+                name = "Jane Doe"; // Reassigning the value of name <br/>
+                age = 31; // Reassigning the value of age
+              </code>
+          </div>
+          </p>
+          <div class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 p-4 mt-2 w-full">
+            <h2 class="font-bold border-2 border-gray-400 bg-orange-500 w-full rounded text-white mb-4 text-center">
+              5. Cart Quantity:
+            </h2>
+            <div class="flex flex-row justify-center items-center gap-3">
+              <button class="cart-qty-button bg-green-500 text-black"
+                onclick="window.location.href = `${window.location.origin}/src/cart-quantity.html`">
+                Click to Cart Quantity
+              </button>
+            </div>
+          </div>
+          <div class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 p-4 mt-1">
+            <p>
+              Variables are fundamental to most programming languages, and understanding how to use them is crucial for
+              manipulating data and controlling the flow of your JavaScript programs.
+            </p>
+          </div>
+        </div>
+        <section class="mt-3">
+          <div class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 p-4 flex flex-col">
+            <h2 class="font-bold text-2xl font-pbold">
+              Lesson 05: Exercises
+            </h2>
+            <hr class="my-4" />
+            <div class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 p-4 mt-1">
+              <h3 class="font-bold mb-3">Exercise 5ab - 5cdefg - 5hijk</h3>
+              <div
+                class="lg:flex lg:flex-row justify-end items-end gap-3 sm:flex-col lg:space-y-0 md:flex-col space-y-3">
+                <button class="back-to-home-button bg-green-500 text-black"
+                  onclick="window.location.href = `${window.location.origin}/src/cart-quantity.html`">
+                  Cart Qty
+                </button>
+                <button class="back-to-home-button bg-sky-500 text-black"
+                  onclick="window.location.href = `${window.location.origin}/src/5ab.html`">
+                  5ab
+                </button>
+                <button class="back-to-home-button bg-orange-500 text-black"
+                  onclick="window.location.href = `${window.location.origin}/src/5cdefg.html`">
+                  5cdefg
+                </button>
+                <button class="bg-purple-500 text-black"
+                  onclick="window.location.href = `${window.location.origin}/src/5hijk.html`">
+                  5hijk
+                </button>
+                <button class="bg-primary text-white"
+                  onclick="window.location.href = `${window.location.origin}/src/calculator.html`">
+                  Calculator
+                </button>
+              </div>
+            </div>
+        </section>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="p-4 flex flex-col items-start justify-start mt-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800">
+        <p class="font-bold hidden">Footer</p>
+        <p class="text-right">
+          Copyright &copy; <span class="text-red-500" id="year">2024</span>
+        </p>
+        <p class="text-right">All Rights Reserved</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    // Variable declaration and initialization, then assign with numbers
+    console.log("==========Variable using let in JavaScript==========");
+    let variable1 = 3;
+    console.log(variable1);
+
+    let calculation = 2 + 2;
+    console.log(calculation);
+    console.log(calculation + 2);
+
+    let result = calculation + 2;
+    console.log(result);
+
+    let message = "Hello, World!";
+    console.log(message); console.log(" ; ");
+
+    // The way to change the value of an existing variable, when we re-assigned the value of variable1, we don't need to use let again
+    variable1 = 5;
+    console.log(variable1);
+
+    // You can reassign the value of a variable as many times as you want
+    variable1 = variable1 + 1;
+    console.log(variable1);
+    console.log("\n");
+    console.log("==========Variable using const in JavaScript==========");
+    const variable2 = 3; // You can't reassign the value of a constant variable
+    // variable2 = 5; // This will throw an error
+    console.log(variable2);
+
+    const calculation2 = 2 + 2;
+    console.log(calculation2);
+
+    const result2 = calculation2 + 2;
+    console.log(result2);
+
+    const message2 = "Hello, World!";
+    console.log(message2);
+
+    console.log("==========Variable using var in JavaScript==========");
+    var variable3 = 3;
+    console.log(variable3);
+
+    var calculation3 = 2 + 2;
+    console.log(calculation3);
+
+    var result3 = calculation3 + 2;
+    console.log(result3);
+
+    var message3 = "Hello, World!";
+    console.log(message3);
+
+    // The way to change the value of an existing variable, when we re-assigned the value of variable3, we don't need to use var again
+    variable3 = 5;
+    console.log(variable3);
+
+    // You can reassign the value of a variable as many times as you want
+    variable3 = variable3 + 1;
+    console.log(variable3);
+
+    // You can reassign the value of a variable as many times as you want
+    variable3 = variable3 + 1;
+    console.log(variable3);
+
+    console.log(typeof variable1);
+    console.log(typeof variable2);
+    console.log(typeof variable3);
+    console.log(typeof calculation);
+    console.log(typeof calculation2);
+    console.log(typeof calculation3);
+    console.log(typeof result);
+    console.log(typeof result2);
+    console.log(typeof result3);
+    console.log(typeof message);
+  </script>
+</body>
+
+</html>
+
+<!-- type="module" src="/main.js" -->

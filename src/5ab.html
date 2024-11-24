@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 5ab | Create Script using Variable: String</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body
+  class="bg-primary max-h-full justify-center items-center h-full sm:h-full md:h-full sm:p-4 md:p-4 p-4 m-auto rounded-lg shadow-lg text-white font-pregular text-lg sm:overflow-scroll md:overflow-scroll overflow-scroll">
+  <div id="app" class="flex flex-col">
+    <header>
+      <div
+        class="h-full max-h-full p-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800">
+        <h2 class="text-2xl font-bold">Lesson 05: Variable in JavaScript</h2>
+        <hr class="my-4" />
+        <div class="mt-6">
+          <p>
+            In this Exercise, we will create a script using a variable with a string value. We will create a console
+            with the string value from the variable.
+            The variable called <code>name</code> with a string value <code>'My name is: ${name}'</code>.
+          </p>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 mt-3 p-4">
+          <h2 class="font-bold">Exercise 52 and 5b</h2>
+          <div class="mt-6 flex flex-row justify-center items-center gap-3 w-full">
+            <section
+              class="bg-primary w-full h-full p-4 m-auto rounded-lg shadow-lg border-2 border-gray-200 text-white font-pregular text-lg mt-1 mb-6 dark:border-gray-700 dark:bg-gray-800">
+              <h2 class="text-2xl font-bold tracking-tight text-blue-400">
+                Output Ground:
+              </h2>
+              <hr class="mt-4 line-clamp-1" />
+              <div id="log"
+                class="flex flex-col justify-between p-4 leading-normal object-cover w-full m-auto font-normal text-gray-700 dark:text-gray-400">
+              </div>
+            </section>
+          </div>
+          <div class="flex flex-row justify-end items-end">
+            <button class="back-to-home-button text-white bg-blue-600" title="Back to home"
+              onclick="window.location.href = `${window.location.origin}/index.html`">
+              Back to home
+            </button>
+          </div>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="p-4 flex flex-col items-start justify-start mt-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800">
+        <p class="font-bold hidden">Footer</p>
+        <p class="text-right">
+          Copyright &copy; <span class="text-red-500" id="year">2024</span>
+        </p>
+        <p class="text-right">All Rights Reserved</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    // Capture the original console.log function
+    const originalLog = console.log;
+    // Override the console.log function
+    console.log = (...messages) => {
+      // Call the original console.log function to keep the log in the console
+      originalLog.apply(console, messages);
+      // Convert messages to a string and append them to the div
+      const logDiv = document.getElementById('log');
+      if (logDiv) {
+        messages.forEach((message) => {
+          const messageElement = document.createElement('div');
+          messageElement.textContent = message.toString();
+          logDiv.appendChild(messageElement);
+        });
+      }
+    };
+
+    // Create a variable called name with a string value
+    let name1 = 'John Doe';
+    // Log the string value from the variable
+    console.log(`My name is: ${name1}`);
+
+    // Create a variable called message with a string value
+    const name2 = 'Chieng Sisovin';
+    // Log the string value from the variable
+    console.log(`My name is: ${name2}`);
+
+    // Create a variable called message with a string value
+    var name3 = 'Cheung Niewin';
+    // Log the string value from the variable
+    console.log(`My name is: ${name3}`);
+  </script>
+</body>
+
+</html>

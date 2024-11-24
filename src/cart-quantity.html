@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Quantity</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body
+    class="bg-primary max-h-full justify-center items-center h-full sm:h-full md:h-full sm:p-4 md:p-4 p-4 m-auto rounded-lg shadow-lg text-white font-pregular text-lg sm:overflow-scroll md:overflow-scroll overflow-scroll"
+  >
+    <div id="#app" class="flex flex-col">
+      <header>
+        <div
+          class="h-full max-h-full p-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800"
+        >
+          <h2 class="text-2xl font-bold">Lesson 05: Cart Quantity</h2>
+          <hr class="my-4" />
+          <div class="mt-6">
+            <p>
+              In this lesson, you will learn how to add a cart quantity to your
+              website.              
+            </p>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section>
+          <div
+            class="bg-gray-700 dark:bg-gray-800 rounded-lg border border-gray-700 mt-3 p-4"
+          >
+            <h2 class="font-bold text-3xl text-sky-600">Cart Quantity</h2>
+            <div class="mt-6 lg:flex lg:flex-row justify-center items-center gap-3 sm:flex-col lg:space-y-0 md:flex-col space-y-3">
+              <button
+                class="show-qty-button text-white bg-red-500"
+                title="Show Quantity"
+                onclick="
+                
+                console.log(`Cart Quantity: ${cartQuantity}`);
+                
+              ">Show Quantity
+              </button>
+              <button
+                class="add-to-cart-button text-black bg-yellow-500"
+                title="Add to cart"
+                onclick="
+                // cartQuantity = cartQuantity + 1; 
+                // cartQuantity += 1; // Call the shortcut operator
+                cartQuantity++; // Call the increment operator
+                console.log(`Cart Quantity: ${cartQuantity}`);
+              ">Add to cart
+              </button>
+              <button
+                class="plus-two-button text-black bg-orange-500"
+                title="Plus Two"
+                onclick="
+                // cartQuantity = cartQuantity + 2;
+                cartQuantity += 2; // Call the shortcut operator
+                console.log(`Cart Quantity: ${cartQuantity}`);
+                ">+2
+              </button>
+               <button
+                class="plus-three-button text-black bg-green-600"
+                title="Plus Three"
+                onclick="
+                // cartQuantity = cartQuantity + 3;
+                cartQuantity += 3; // Call the shortcut operator
+                console.log(`Cart Quantity: ${cartQuantity}`);                
+                ">+3
+              </button>
+               <button
+                class="reset-button text-white bg-indigo-800"
+                title="Reset Cart"
+                onclick="
+                cartQuantity = 0;
+                console.log('Cart was reset.');
+                console.log(`Cart Quantity: ${cartQuantity}`);                
+                ">Reset Cart
+              </button>
+            </div>
+            <div class="mt-6 flex flex-row justify-end items-end">
+              <button
+                class="back-to-home-button text-white font-pblack bg-sky-600"
+                title="Back to home"
+                onclick="window.location.href = `${window.location.origin}/index.html`"
+              >
+                Back to home
+              </button>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div
+          class="p-4 flex flex-col items-start justify-start mt-4 rounded-lg shadow border-2 border-gray-700 dark:border-gray-800 bg-gray-700 dark:bg-gray-800"
+        >
+          <p class="font-bold hidden">Footer</p>
+          <p class="text-right">
+            Copyright &copy; <span class="text-red-500" id="year">2024</span>
+          </p>
+          <p class="text-right">All Rights Reserved</p>
+        </div>
+      </footer>
+    </div>
+     <script>
+      let cartQuantity = 0;
+    </script>
+  </body>
+</html>
